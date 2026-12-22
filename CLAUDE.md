@@ -33,8 +33,10 @@ Builds, rama `main`): cada `git push` despliega solo. No hace falta
 ## CONVENCIONES
 
 - HTML + CSS + JS vanilla, sin frameworks.
-- Paleta propia de este sitio: ocre dorado (`--principal:#A6790C`), distinta
-  de la de cualquier otro sitio del ecosistema (ver `assets/css/common.css`).
+- Desde dic-2026 usa el mismo marco que las webs de la ESO (CSS de CyR): azul
+  común (`--principal:#1B4F8A`) y el ocre dorado como color propio del curso
+  (`--acento:#A6790C`), en la cabecera de la portada y en el portal. Las
+  presentaciones conservan su propio CSS (`presentaciones/presentaciones.css`).
 - Commit de los cambios sin esperar a que se pida explícitamente (según avanza
   el trabajo), nunca `git push` sin confirmación expresa.
 - Ver `README.md` para cómo añadir sesiones.

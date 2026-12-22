@@ -9,133 +9,66 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
+<link rel="stylesheet" href="assets/css/hub.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Saltar al contenido</a>
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-<header class="hd">
-  <a class="lg" href="/">ATEDU 3º ESO</a>
-  <span class="sb">IES Jiménez de Quesada · 2026-27</span>
+<header class="curso-hd">
+  <span class="curso-sb">ATEDU 3º ESO · 3.er trimestre</span>
 </header>
-<nav class="nav" aria-label="Secciones">
-  <a href="/">Inicio</a>
-  <a href="trimestre-1.html">1.er trimestre</a>
-  <a href="trimestre-2.html">2.º trimestre</a>
-  <span class="cur">3.er trimestre</span>
+
+<nav class="curso-navcross" role="navigation" aria-label="Navegación entre trimestres">
+  <a href="index.html"><span>🏠</span><span class="nc-lbl">Índice</span></a>
+  <span class="nc-sep">·</span>
+  <a href="trimestre-1.html"><span>🍂</span><span class="nc-lbl">1.er trimestre</span></a>
+  <span class="nc-sep">·</span>
+  <a href="trimestre-2.html"><span>❄️</span><span class="nc-lbl">2.º trimestre</span></a>
+  <span class="nc-sep">·</span>
+  <span class="nc-current"><span>🌼</span><span class="nc-lbl">3.er trimestre</span></span>
 </nav>
 
-<main id="main">
-  <div class="wrap">
-    <h1 class="tit">🌼 3.er trimestre</h1>
-    <p class="lead">Doce sesiones, una cada miércoles, del 31 de marzo al 16 de junio. Decisiones de todos los días, con sus números, y una película.</p>
+<div id="main-content">
 
-    <section class="bloque">
-      <h2>Sesiones</h2>
+<section class="unidad-titulo-hero">
+  <div class="num">Trimestre 3</div>
+  <h1>🌼 3.er trimestre</h1>
+  <div class="duracion">⏱️ Doce sesiones, una cada miércoles, del 31 de marzo al 16 de junio. Decisiones de todos los días, con sus números, y una película.</div>
+</section>
 
-      <!-- PLANTILLA: copia este bloque para una sesión nueva y complétalo -->
-      <!--
-      <article class="sesion">
-        <div class="sesion-fecha">Fecha por confirmar</div>
-        <h3 class="sesion-titulo">Título de la actividad</h3>
-        <p class="sesion-desc">Breve descripción de la sesión.</p>
-        <a class="sesion-link" href="presentaciones/sXX.html">Ver presentación &#8599;</a>
-      </article>
-      -->
-      <!-- FIN PLANTILLA -->
+<div class="hub-main">
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 31 de marzo</div>
-        <h3 class="sesion-titulo">S24 &middot; El móvil que llevas en el bolsillo</h3>
-        <p class="sesion-desc">ODS 12. Lo que cuesta fabricar un móvil, de qué está hecho y cuánto conviene alargar su vida.</p>
-        <a class="sesion-link" href="presentaciones/s24.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
+<div class="section-title">🗓️ Sesiones</div>
+<div class="bg bg-large filas">
+<!-- PLANTILLA: copia esta línea para una sesión nueva, quita los signos de comentario y complétala
+  <a href="presentaciones/sXX.html" class="bc"><span class="bi">🗓️</span><span class="bk">SXX &middot; Título de la actividad</span><span class="bn">Miércoles X de mes · Breve descripción de la sesión.</span></a>
+FIN PLANTILLA -->
+  <a href="presentaciones/s24.html" class="bc"><span class="bi">🗓️</span><span class="bk">S24 &middot; El móvil que llevas en el bolsillo</span><span class="bn">Miércoles 31 de marzo · ODS 12. Lo que cuesta fabricar un móvil, de qué está hecho y cuánto conviene alargar su vida.</span></a>
+  <a href="presentaciones/s25.html" class="bc"><span class="bi">🗓️</span><span class="bk">S25 &middot; Lo que comemos</span><span class="bn">Miércoles 7 de abril · ODS 2 y 13. La huella de carbono y de agua de lo que hay en el plato.</span></a>
+  <a href="presentaciones/s26.html" class="bc"><span class="bi">🗓️</span><span class="bk">S26 &middot; La ropa</span><span class="bn">Miércoles 14 de abril · ODS 12. Cuánta ropa compramos, cuánta tiramos y el agua que hay detrás de una camiseta.</span></a>
+  <a href="presentaciones/s27.html" class="bc"><span class="bi">🗓️</span><span class="bk">S27 &middot; Placas solares en el tejado</span><span class="bn">Miércoles 21 de abril · ODS 7. ¿Le salen las cuentas al instituto? Calculadora de producción, ahorro y amortización. Si sobra tiempo, empezamos la película.</span></a>
+  <a href="presentaciones/s28.html" class="bc"><span class="bi">🗓️</span><span class="bk">S28 &middot; El niño que domó el viento (2.ª parte)</span><span class="bn">Miércoles 28 de abril · ODS 7, 2, 4 y 13. Terminamos la película del molino de William y la repasamos con diez preguntas.</span></a>
+  <a href="presentaciones/s29.html" class="bc"><span class="bi">🗓️</span><span class="bk">S29 &middot; ¿Coche eléctrico?</span><span class="bn">Miércoles 5 de mayo · ODS 11 y 13. Emisiones en todo el ciclo de vida y costes, gasolina frente a eléctrico.</span></a>
+  <a href="presentaciones/s30.html" class="bc"><span class="bi">🗓️</span><span class="bk">S30 &middot; El agua de Granada</span><span class="bn">Miércoles 12 de mayo · ODS 6. Embalses, quién usa el agua de la cuenca y dónde se ahorra más.</span></a>
+  <a href="presentaciones/s31.html" class="bc"><span class="bi">🗓️</span><span class="bk">S31 &middot; La factura de la luz</span><span class="bn">Miércoles 19 de mayo · ODS 7. Punta, llano y valle: leer una factura y decidir cuándo poner la lavadora.</span></a>
+  <a href="presentaciones/s32.html" class="bc"><span class="bi">🗓️</span><span class="bk">S32 &middot; ¿Cuánto cuesta vivir solo?</span><span class="bn">Miércoles 26 de mayo · ODS 11. Alquiler, salario y emancipación: las cuentas de irse de casa.</span></a>
+  <a href="presentaciones/s33.html" class="bc"><span class="bi">🗓️</span><span class="bk">S33 &middot; Una botella de plástico</span><span class="bn">Miércoles 2 de junio · ODS 12 y 14. Botella de usar y tirar frente a cantimplora, en dinero y en plástico.</span></a>
+  <a href="presentaciones/s34.html" class="bc"><span class="bi">🗓️</span><span class="bk">S34 &middot; El calor en el aula</span><span class="bn">Miércoles 9 de junio · ODS 3 y 13. Medimos la temperatura del aula y la comparamos con el límite legal.</span></a>
+  <a href="presentaciones/s35.html" class="bc"><span class="bi">🗓️</span><span class="bk">S35 &middot; Repaso y cierre del curso</span><span class="bn">Miércoles 16 de junio · Los tres trimestres en doce preguntas y, para terminar, la decisión de cada uno con el dato que la respalda.</span></a>
+</div>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 7 de abril</div>
-        <h3 class="sesion-titulo">S25 &middot; Lo que comemos</h3>
-        <p class="sesion-desc">ODS 2 y 13. La huella de carbono y de agua de lo que hay en el plato.</p>
-        <a class="sesion-link" href="presentaciones/s25.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
+<p class="foot">
+  IES Jiménez de Quesada · Santa Fe (Granada)<br>
+  © 2026-27 Manuel Alonso Herrera
+  <br>💬 Erratas y sugerencias: <a href="mailto:malonso72@gmail.com?subject=ATEDU%203%C2%BA%20ESO%20%E2%80%94%20IES%20Jim%C3%A9nez%20de%20Quesada">malonso72@gmail.com</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/calendario.html">🗓️ Calendario escolar 2026-27</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/">🏛️ Otras asignaturas</a>
+</p>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 14 de abril</div>
-        <h3 class="sesion-titulo">S26 &middot; La ropa</h3>
-        <p class="sesion-desc">ODS 12. Cuánta ropa compramos, cuánta tiramos y el agua que hay detrás de una camiseta.</p>
-        <a class="sesion-link" href="presentaciones/s26.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
+</div>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 21 de abril</div>
-        <h3 class="sesion-titulo">S27 &middot; Placas solares en el tejado</h3>
-        <p class="sesion-desc">ODS 7. ¿Le salen las cuentas al instituto? Calculadora de producción, ahorro y amortización. Si sobra tiempo, empezamos la película.</p>
-        <a class="sesion-link" href="presentaciones/s27.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 28 de abril</div>
-        <h3 class="sesion-titulo">S28 &middot; El niño que domó el viento (2.ª parte)</h3>
-        <p class="sesion-desc">ODS 7, 2, 4 y 13. Terminamos la película del molino de William y la repasamos con diez preguntas.</p>
-        <a class="sesion-link" href="presentaciones/s28.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 5 de mayo</div>
-        <h3 class="sesion-titulo">S29 &middot; ¿Coche eléctrico?</h3>
-        <p class="sesion-desc">ODS 11 y 13. Emisiones en todo el ciclo de vida y costes, gasolina frente a eléctrico.</p>
-        <a class="sesion-link" href="presentaciones/s29.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 12 de mayo</div>
-        <h3 class="sesion-titulo">S30 &middot; El agua de Granada</h3>
-        <p class="sesion-desc">ODS 6. Embalses, quién usa el agua de la cuenca y dónde se ahorra más.</p>
-        <a class="sesion-link" href="presentaciones/s30.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 19 de mayo</div>
-        <h3 class="sesion-titulo">S31 &middot; La factura de la luz</h3>
-        <p class="sesion-desc">ODS 7. Punta, llano y valle: leer una factura y decidir cuándo poner la lavadora.</p>
-        <a class="sesion-link" href="presentaciones/s31.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 26 de mayo</div>
-        <h3 class="sesion-titulo">S32 &middot; ¿Cuánto cuesta vivir solo?</h3>
-        <p class="sesion-desc">ODS 11. Alquiler, salario y emancipación: las cuentas de irse de casa.</p>
-        <a class="sesion-link" href="presentaciones/s32.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 2 de junio</div>
-        <h3 class="sesion-titulo">S33 &middot; Una botella de plástico</h3>
-        <p class="sesion-desc">ODS 12 y 14. Botella de usar y tirar frente a cantimplora, en dinero y en plástico.</p>
-        <a class="sesion-link" href="presentaciones/s33.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 9 de junio</div>
-        <h3 class="sesion-titulo">S34 &middot; El calor en el aula</h3>
-        <p class="sesion-desc">ODS 3 y 13. Medimos la temperatura del aula y la comparamos con el límite legal.</p>
-        <a class="sesion-link" href="presentaciones/s34.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 16 de junio</div>
-        <h3 class="sesion-titulo">S35 &middot; Repaso y cierre del curso</h3>
-        <p class="sesion-desc">Los tres trimestres en doce preguntas y, para terminar, la decisión de cada uno con el dato que la respalda.</p>
-        <a class="sesion-link" href="presentaciones/s35.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-    </section>
-  </div>
-</main>
-
-<footer class="ft">
-  IES Jiménez de Quesada · Santa Fe (Granada) · Curso 2026-27
-</footer>
-
+</div>
 </body>
 </html>

@@ -9,140 +9,67 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
+<link rel="stylesheet" href="assets/css/hub.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Saltar al contenido</a>
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-<header class="hd">
-  <a class="lg" href="/">ATEDU 3º ESO</a>
-  <span class="sb">IES Jiménez de Quesada · 2026-27</span>
+<header class="curso-hd">
+  <span class="curso-sb">ATEDU 3º ESO · 1.er trimestre</span>
 </header>
-<nav class="nav" aria-label="Secciones">
-  <a href="/">Inicio</a>
-  <span class="cur">1.er trimestre</span>
-  <a href="trimestre-2.html">2.º trimestre</a>
-  <a href="trimestre-3.html">3.er trimestre</a>
+
+<nav class="curso-navcross" role="navigation" aria-label="Navegación entre trimestres">
+  <a href="index.html"><span>🏠</span><span class="nc-lbl">Índice</span></a>
+  <span class="nc-sep">·</span>
+  <span class="nc-current"><span>🍂</span><span class="nc-lbl">1.er trimestre</span></span>
+  <span class="nc-sep">·</span>
+  <a href="trimestre-2.html"><span>❄️</span><span class="nc-lbl">2.º trimestre</span></a>
+  <span class="nc-sep">·</span>
+  <a href="trimestre-3.html"><span>🌼</span><span class="nc-lbl">3.er trimestre</span></a>
 </nav>
 
-<main id="main">
-  <div class="wrap">
-    <h1 class="tit">🍂 1.er trimestre</h1>
-    <p class="lead">Trece sesiones, una cada miércoles, del 23 de septiembre al 16 de diciembre.</p>
+<div id="main-content">
 
-    <section class="bloque">
-      <h2>Sesiones</h2>
+<section class="unidad-titulo-hero">
+  <div class="num">Trimestre 1</div>
+  <h1>🍂 1.er trimestre</h1>
+  <div class="duracion">⏱️ Trece sesiones, una cada miércoles, del 23 de septiembre al 16 de diciembre.</div>
+</section>
 
-      <!-- PLANTILLA: copia este bloque para una sesión nueva y complétalo -->
-      <!--
-      <article class="sesion">
-        <div class="sesion-fecha">Fecha por confirmar</div>
-        <h3 class="sesion-titulo">Título de la actividad</h3>
-        <p class="sesion-desc">Breve descripción de la sesión.</p>
-        <a class="sesion-link" href="presentaciones/sXX.html">Ver presentación &#8599;</a>
-      </article>
-      -->
-      <!-- FIN PLANTILLA -->
+<div class="hub-main">
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 23 de septiembre</div>
-        <h3 class="sesion-titulo">S01 &middot; Los ODS y de dónde salen</h3>
-        <p class="sesion-desc">Qué son los Objetivos de Desarrollo Sostenible, de dónde vienen (de la ONU a los Objetivos del Milenio y de ahí a la Agenda 2030), qué significa &laquo;sostenible&raquo; y los diecisiete agrupados en las cinco P. Incluye vídeo, panel interactivo y un cuestionario final de diez preguntas para resolver entre todos.</p>
-        <a class="sesion-link" href="presentaciones/s01.html">Ver presentación &#8599;</a>
-      </article>
+<div class="section-title">🗓️ Sesiones</div>
+<div class="bg bg-large filas">
+<!-- PLANTILLA: copia esta línea para una sesión nueva, quita los signos de comentario y complétala
+  <a href="presentaciones/sXX.html" class="bc"><span class="bi">🗓️</span><span class="bk">SXX &middot; Título de la actividad</span><span class="bn">Miércoles X de mes · Breve descripción de la sesión.</span></a>
+FIN PLANTILLA -->
+  <a href="presentaciones/s01.html" class="bc"><span class="bi">🗓️</span><span class="bk">S01 &middot; Los ODS y de dónde salen</span><span class="bn">Miércoles 23 de septiembre · Qué son los Objetivos de Desarrollo Sostenible, de dónde vienen (de la ONU a los Objetivos del Milenio y de ahí a la Agenda 2030), qué significa &laquo;sostenible&raquo; y los diecisiete agrupados en las cinco P. Incluye vídeo, panel interactivo y un cuestionario final de diez preguntas para resolver entre todos.</span></a>
+  <a href="presentaciones/s02.html" class="bc"><span class="bi">🗓️</span><span class="bk">S02 &middot; La energía que gastamos</span><span class="bn">Miércoles 30 de septiembre · ODS 7: qué pide exactamente, la diferencia entre potencia y energía (E = P · t) y un caso real — cambiar los fluorescentes del centro por tubos LED. Con calculadora para ver cómo cambia la decisión al cambiar un dato, y cuestionario final.</span></a>
+  <a href="presentaciones/s03.html" class="bc"><span class="bi">🗓️</span><span class="bk">S03 &middot; Lo que tiramos</span><span class="bn">Miércoles 7 de octubre · ODS 12: adónde va la basura que generamos (464 kg por persona y año), por qué recoger no es reciclar, y cuánto reciclable se escapa en el aula. Con calculadora y cuestionario.</span></a>
+  <a href="presentaciones/s04.html" class="bc"><span class="bi">🗓️</span><span class="bk">S04 &middot; El agua del grifo</span><span class="bn">Miércoles 14 de octubre · ODS 6: cuánta agua gasta cada gesto y si compensa cambiar el rociador de la ducha. La misma cuenta que con los tubos LED, con otro recurso.</span></a>
+  <a href="presentaciones/s05.html" class="bc"><span class="bi">🗓️</span><span class="bk">S05 &middot; El clima ya ha cambiado</span><span class="bn">Miércoles 21 de octubre · ODS 13: los registros de AEMET (julio de 2026 en Granada), quién emite en España y cuánto CO₂ evita el cambio a LED de la sesión 2.</span></a>
+  <a href="presentaciones/s06.html" class="bc"><span class="bi">🗓️</span><span class="bk">S06 &middot; Cómo venimos al instituto</span><span class="bn">Miércoles 28 de octubre · ODS 11: encuesta de la clase, CO₂ por kilómetro según cómo viajes, y qué pasaría si algunos dejaran el coche.</span></a>
+  <a href="presentaciones/s07.html" class="bc"><span class="bi">🗓️</span><span class="bk">S07 &middot; La comida que tiramos</span><span class="bn">Miércoles 4 de noviembre · ODS 2: el hambre en el mundo frente a los 24,3 kg de comida que tira cada persona en España al año, y cuánto dinero se va a la basura en una casa.</span></a>
+  <a href="presentaciones/s08.html" class="bc"><span class="bi">🗓️</span><span class="bk">S08 &middot; Dormir, moverse, pantallas</span><span class="bn">Miércoles 11 de noviembre · ODS 3: esperanza de vida, sueño y actividad física de los adolescentes españoles, y una calculadora privada para repartir las 24 horas del día.</span></a>
+  <a href="presentaciones/s09.html" class="bc"><span class="bi">🗓️</span><span class="bk">S09 &middot; Para qué sirve terminar</span><span class="bn">Miércoles 18 de noviembre · ODS 4: abandono temprano en España y Andalucía, y el paro según el nivel de estudios.</span></a>
+  <a href="presentaciones/s10.html" class="bc"><span class="bi">🗓️</span><span class="bk">S10 &middot; Igualdad, con números</span><span class="bn">Miércoles 25 de noviembre · ODS 5: la brecha salarial, las mujeres en las ingenierías y lo que suma la diferencia a lo largo de una vida laboral. Coincide con el 25N.</span></a>
+  <a href="presentaciones/s11.html" class="bc"><span class="bi">🗓️</span><span class="bk">S11 &middot; Un trabajo digno</span><span class="bn">Miércoles 2 de diciembre · ODS 8: el paro juvenil en Andalucía, el trabajo infantil en el mundo y cuántas horas de salario mínimo cuesta lo que compramos.</span></a>
+  <a href="presentaciones/s12.html" class="bc"><span class="bi">🗓️</span><span class="bk">S12 &middot; Desigualdades</span><span class="bn">Miércoles 9 de diciembre · ODS 10: cómo se reparte la riqueza del mundo, con 100 caramelos repartidos en la clase, y el Gini de España.</span></a>
+  <a href="presentaciones/s13.html" class="bc"><span class="bi">🗓️</span><span class="bk">S13 &middot; Lo que hemos aprendido</span><span class="bn">Miércoles 16 de diciembre · Repaso del trimestre: un dato de cada sesión y un cuestionario de doce preguntas.</span></a>
+</div>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 30 de septiembre</div>
-        <h3 class="sesion-titulo">S02 &middot; La energía que gastamos</h3>
-        <p class="sesion-desc">ODS 7: qué pide exactamente, la diferencia entre potencia y energía (E = P · t) y un caso real — cambiar los fluorescentes del centro por tubos LED. Con calculadora para ver cómo cambia la decisión al cambiar un dato, y cuestionario final.</p>
-        <a class="sesion-link" href="presentaciones/s02.html">Ver presentación &#8599;</a>
-      </article>
+<p class="foot">
+  IES Jiménez de Quesada · Santa Fe (Granada)<br>
+  © 2026-27 Manuel Alonso Herrera
+  <br>💬 Erratas y sugerencias: <a href="mailto:malonso72@gmail.com?subject=ATEDU%203%C2%BA%20ESO%20%E2%80%94%20IES%20Jim%C3%A9nez%20de%20Quesada">malonso72@gmail.com</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/calendario.html">🗓️ Calendario escolar 2026-27</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/">🏛️ Otras asignaturas</a>
+</p>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 7 de octubre</div>
-        <h3 class="sesion-titulo">S03 &middot; Lo que tiramos</h3>
-        <p class="sesion-desc">ODS 12: adónde va la basura que generamos (464 kg por persona y año), por qué recoger no es reciclar, y cuánto reciclable se escapa en el aula. Con calculadora y cuestionario.</p>
-        <a class="sesion-link" href="presentaciones/s03.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
+</div>
 
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 14 de octubre</div>
-        <h3 class="sesion-titulo">S04 &middot; El agua del grifo</h3>
-        <p class="sesion-desc">ODS 6: cuánta agua gasta cada gesto y si compensa cambiar el rociador de la ducha. La misma cuenta que con los tubos LED, con otro recurso.</p>
-        <a class="sesion-link" href="presentaciones/s04.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 21 de octubre</div>
-        <h3 class="sesion-titulo">S05 &middot; El clima ya ha cambiado</h3>
-        <p class="sesion-desc">ODS 13: los registros de AEMET (julio de 2026 en Granada), quién emite en España y cuánto CO₂ evita el cambio a LED de la sesión 2.</p>
-        <a class="sesion-link" href="presentaciones/s05.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 28 de octubre</div>
-        <h3 class="sesion-titulo">S06 &middot; Cómo venimos al instituto</h3>
-        <p class="sesion-desc">ODS 11: encuesta de la clase, CO₂ por kilómetro según cómo viajes, y qué pasaría si algunos dejaran el coche.</p>
-        <a class="sesion-link" href="presentaciones/s06.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 4 de noviembre</div>
-        <h3 class="sesion-titulo">S07 &middot; La comida que tiramos</h3>
-        <p class="sesion-desc">ODS 2: el hambre en el mundo frente a los 24,3 kg de comida que tira cada persona en España al año, y cuánto dinero se va a la basura en una casa.</p>
-        <a class="sesion-link" href="presentaciones/s07.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 11 de noviembre</div>
-        <h3 class="sesion-titulo">S08 &middot; Dormir, moverse, pantallas</h3>
-        <p class="sesion-desc">ODS 3: esperanza de vida, sueño y actividad física de los adolescentes españoles, y una calculadora privada para repartir las 24 horas del día.</p>
-        <a class="sesion-link" href="presentaciones/s08.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 18 de noviembre</div>
-        <h3 class="sesion-titulo">S09 &middot; Para qué sirve terminar</h3>
-        <p class="sesion-desc">ODS 4: abandono temprano en España y Andalucía, y el paro según el nivel de estudios.</p>
-        <a class="sesion-link" href="presentaciones/s09.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 25 de noviembre</div>
-        <h3 class="sesion-titulo">S10 &middot; Igualdad, con números</h3>
-        <p class="sesion-desc">ODS 5: la brecha salarial, las mujeres en las ingenierías y lo que suma la diferencia a lo largo de una vida laboral. Coincide con el 25N.</p>
-        <a class="sesion-link" href="presentaciones/s10.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 2 de diciembre</div>
-        <h3 class="sesion-titulo">S11 &middot; Un trabajo digno</h3>
-        <p class="sesion-desc">ODS 8: el paro juvenil en Andalucía, el trabajo infantil en el mundo y cuántas horas de salario mínimo cuesta lo que compramos.</p>
-        <a class="sesion-link" href="presentaciones/s11.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 9 de diciembre</div>
-        <h3 class="sesion-titulo">S12 &middot; Desigualdades</h3>
-        <p class="sesion-desc">ODS 10: cómo se reparte la riqueza del mundo, con 100 caramelos repartidos en la clase, y el Gini de España.</p>
-        <a class="sesion-link" href="presentaciones/s12.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-      <article class="sesion">
-        <div class="sesion-fecha">Miércoles 16 de diciembre</div>
-        <h3 class="sesion-titulo">S13 &middot; Lo que hemos aprendido</h3>
-        <p class="sesion-desc">Repaso del trimestre: un dato de cada sesión y un cuestionario de doce preguntas.</p>
-        <a class="sesion-link" href="presentaciones/s13.html">Ver presentaci&oacute;n &#8599;</a>
-      </article>
-
-    </section>
-  </div>
-</main>
-
-<footer class="ft">
-  IES Jiménez de Quesada · Santa Fe (Granada) · Curso 2026-27
-</footer>
-
+</div>
 </body>
 </html>

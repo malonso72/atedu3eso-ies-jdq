@@ -9,12 +9,11 @@ grupo.
 
 1. Abre la página del trimestre que corresponda (`trimestre-1.html`,
    `trimestre-2.html` o `trimestre-3.html`).
-2. Copia el bloque comentado que empieza por `<!-- PLANTILLA -->` y
-   termina en `<!-- FIN PLANTILLA -->`.
-3. Pega la copia (sin los comentarios `<!--` `-->`) en el lugar que
-   corresponda por fecha, dentro de `<section class="bloque">`.
-4. Rellena fecha, título, descripción y el enlace a la presentación
-   (o borra la línea del enlace si esa sesión no tiene).
+2. Copia la línea de ejemplo que hay entre `<!-- PLANTILLA` y `FIN PLANTILLA -->`,
+   dentro de la lista de sesiones.
+3. Pégala, ya sin los signos de comentario, en el lugar que le corresponda por fecha.
+4. Rellena el enlace a la presentación, el título («S36 · …») y, en la
+   descripción, la fecha seguida de « · » y el resumen de la sesión.
 5. Guarda, haz commit y `git push`.
 
 ## Desplegar cambios
@@ -31,7 +30,9 @@ trimestre-1.html     → sesiones del 1er trimestre
 trimestre-2.html     → sesiones del 2º trimestre
 trimestre-3.html     → sesiones del 3er trimestre
 presentaciones/     → una presentación HTML por sesión (sXX.html) + su CSS y JS
-assets/css/common.css → estilos comunes de todo el sitio
+assets/css/common.css → estilos comunes (los mismos que CyR, con acento ocre)
+assets/css/hub.css    → portada e índices de trimestre (cabecera, filas, pie)
+img/                → logo y dibujos de la cabecera
 favicon.svg
 wrangler.toml
 ```

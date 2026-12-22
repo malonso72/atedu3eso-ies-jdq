@@ -10,73 +10,50 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
+<link rel="stylesheet" href="assets/css/hub.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Saltar al contenido</a>
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-<header class="hd">
-  <a class="lg" href="/">ATEDU 3º ESO</a>
-  <span class="sb">IES Jiménez de Quesada · 2026-27</span>
-</header>
-<nav class="nav" aria-label="Secciones">
-  <span class="cur">Inicio</span>
-  <a href="trimestre-1.html">1er trimestre</a>
-  <a href="trimestre-2.html">2º trimestre</a>
-  <a href="trimestre-3.html">3er trimestre</a>
-</nav>
-
-<main id="main">
-  <div class="wrap">
-    <div class="hero">
-      <h1>🌱 Decisiones para un mundo sostenible</h1>
-      <p>ATEDU (Atención Educativa) de 3.º ESO: una sesión por semana en torno a los Objetivos de Desarrollo Sostenible — qué son, qué problemas hay detrás y qué se decide con datos.</p>
-    </div>
-
-    <section class="bloque">
-      <h2>Cómo funciona</h2>
-      <div class="info-box">
-        <p>Cada sesión es independiente y dura una hora: no hace falta nada de la semana anterior para seguirla. Aquí se publica la presentación de cada una, en el trimestre que corresponda.</p>
-      </div>
-      <div class="info-box">
-        <p>En ATEDU se aplica lo aprendido en Tecnología, Matemáticas, Física y Química o Lengua, pero no se vuelve a explicar ese contenido: se usa para entender un problema real y decidir sobre él.</p>
-      </div>
-    </section>
-
-    <section class="bloque">
-      <h2>Evaluación</h2>
-      <div class="info-box">
-        <p>ATEDU es una materia con calificación propia: la nota aparece en el boletín, aunque no computa para la promoción de curso ni para la titulación.</p>
-      </div>
-    </section>
-
-    <section class="bloque">
-      <h2>Sesiones por trimestre</h2>
-      <div class="cards">
-        <a class="card" href="trimestre-1.html">
-          <span class="ic">🍂</span>
-          <h2>1er trimestre</h2>
-          <p>Actividades y presentaciones de las sesiones.</p>
-        </a>
-        <a class="card" href="trimestre-2.html">
-          <span class="ic">❄️</span>
-          <h2>2º trimestre</h2>
-          <p>Actividades y presentaciones de las sesiones.</p>
-        </a>
-        <a class="card" href="trimestre-3.html">
-          <span class="ic">🌼</span>
-          <h2>3er trimestre</h2>
-          <p>Actividades y presentaciones de las sesiones.</p>
-        </a>
-      </div>
-    </section>
+<div class="hd-hero">
+  <div class="hd-hero-logo"><img loading="lazy" src="img/logoantiguo.jpg" alt="Logo IES Jiménez de Quesada"></div>
+  <div class="hd-hero-text">
+    <h1>Atención Educativa · 3º ESO</h1>
+    <p>IES Jiménez de Quesada · Santa Fe (Granada)<br>Profesor: Manuel Alonso Herrera · Curso 2026-27</p>
   </div>
-</main>
+</div>
 
-<footer class="ft">
-  IES Jiménez de Quesada · Santa Fe (Granada) · Curso 2026-27
-</footer>
+<div class="hub-main" id="main-content">
 
+<!-- ══════════════════ TRIMESTRES ══════════════════ -->
+<div class="section-title">🌱 Decisiones para un mundo sostenible <span class="desc">35 sesiones · una cada miércoles</span></div>
+<p class="intro-atedu">ATEDU (Atención Educativa) de 3.º ESO: una sesión por semana en torno a los Objetivos de Desarrollo Sostenible — qué son, qué problemas hay detrás y qué se decide con datos.</p>
+
+<div class="unidades-filas">
+  <a href="trimestre-1.html" class="uf u1"><svg class="uf-ico" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 11 9 5 19 4c1 10-5 15-14 15z"/><path d="M5 19l9-9"/></svg><span class="uf-txt"><span class="uf-num">T1</span><span class="uf-tit">1.er trimestre</span><span class="uf-desc">Trece sesiones, una cada miércoles, del 23 de septiembre al 16 de diciembre.</span></span></a>
+  <a href="trimestre-2.html" class="uf u2"><svg class="uf-ico" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/><path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/></svg><span class="uf-txt"><span class="uf-num">T2</span><span class="uf-tit">2.º trimestre</span><span class="uf-desc">Diez sesiones, una cada miércoles, del 13 de enero al 17 de marzo. Los seis ODS que faltaban y, al final, una decisión propia con datos.</span></span></a>
+  <a href="trimestre-3.html" class="uf u3"><svg class="uf-ico" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="10" r="2.5"/><path d="M12 7.5c0-3 3-4 3-1.5S12 7.5 12 7.5zM12 7.5c0-3-3-4-3-1.5S12 7.5 12 7.5zM14.5 10c3 0 4 3 1.5 3s-1.5-3-1.5-3zM9.5 10c-3 0-4 3-1.5 3s1.5-3 1.5-3z"/><path d="M12 12.5V21M12 17c-2-2-4-2-5-1M12 18c2-2 4-2 5-1"/></svg><span class="uf-txt"><span class="uf-num">T3</span><span class="uf-tit">3.er trimestre</span><span class="uf-desc">Doce sesiones, una cada miércoles, del 31 de marzo al 16 de junio. Decisiones de todos los días, con sus números, y una película.</span></span></a>
+</div>
+
+<details class="criterios">
+  <summary>📋 Cómo funciona y cómo se evalúa</summary>
+  <div class="criterios-body">
+    <p>Cada sesión es independiente y dura una hora: no hace falta nada de la semana anterior para seguirla. Aquí se publica la presentación de cada una, en el trimestre que corresponda.</p>
+    <p>En ATEDU se aplica lo aprendido en Tecnología, Matemáticas, Física y Química o Lengua, pero no se vuelve a explicar ese contenido: se usa para entender un problema real y decidir sobre él.</p>
+    <p><strong>Evaluación.</strong> ATEDU es una materia con calificación propia: la nota aparece en el boletín, aunque no computa para la promoción de curso ni para la titulación.</p>
+  </div>
+</details>
+
+<p class="foot">
+  IES Jiménez de Quesada · Santa Fe (Granada)<br>
+  © 2026-27 Manuel Alonso Herrera
+  <br>💬 Erratas y sugerencias: <a href="mailto:malonso72@gmail.com?subject=ATEDU%203%C2%BA%20ESO%20%E2%80%94%20IES%20Jim%C3%A9nez%20de%20Quesada">malonso72@gmail.com</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/calendario.html">🗓️ Calendario escolar 2026-27</a>
+  <br><a href="https://tecnologia-ies-jdq.malonso72.workers.dev/">🏛️ Otras asignaturas</a>
+</p>
+
+</div>
 </body>
 </html>

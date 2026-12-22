@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".34">
+<g transform="translate(2 22) scale(.82)">
+<!-- globo terráqueo -->
+<g transform="translate(80 85)"><circle r="44"/><ellipse rx="18" ry="44"/><path d="M-44 0h88M-38-22h76M-38 22h76M0-44v88"/></g>
+<!-- hoja -->
+<g transform="translate(196 50)"><path d="M0 70C-6 30 20 4 60 0c4 40-20 68-60 70z"/><path d="M0 70L46 16M18 50h16M28 38V24"/></g>
+<!-- gota -->
+<g transform="translate(70 172)"><path d="M0 0c14 18 22 30 22 42a22 22 0 0 1-44 0c0-12 8-24 22-42z"/><path d="M-10 44a11 11 0 0 0 8 10"/></g>
+<!-- termómetro -->
+<g transform="translate(200 150)"><rect x="-7" y="0" width="14" height="56" rx="7"/><circle cy="66" r="12"/><path d="M0 18v48M10 10h8M10 22h8M10 34h8"/></g>
+</g>
+</svg>
